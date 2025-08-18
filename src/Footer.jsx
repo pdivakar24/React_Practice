@@ -1,7 +1,7 @@
 function Footer(){
     return (
         <footer>
-            This web rights is rerserved by divakar
+            <center>This web rights is reserved by divakar</center>
         </footer>
     );
 }

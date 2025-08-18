@@ -7,19 +7,19 @@ function CourseList() {
     const courses = [
         {
             name: "HTML full Course",
-            price: "₹899",
+            price: 899,
             image: img1,
             rating: 5
         },
         {
             name: "CSS Full Course",
-            price: "₹899",
+            price: 899,
             image: img2,
             rating: 5
         },
         {
             name: "JavaScript full Course",
-            price: "₹999",
+            price: 999,
             image: img3,
             rating: 4
         },
